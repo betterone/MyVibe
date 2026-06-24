@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="自主研发 AI 项目展示与归档，集中存放智能体、生成式工具、业务自动化和实验项目。"
+    />
+    <title>自主研发 AI 项目库</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow">In-house AI projects</p>
+          <h1 id="page-title">自主研发 AI 项目库</h1>
+          <p class="intro">
+            集中存放各类自主研发的 AI 项目，记录从原型、实验到可交付工具的每一次迭代。
+          </p>
+        </div>
+
+        <div class="signal-panel" aria-label="AI 项目动态图谱">
+          <canvas id="project-canvas" width="620" height="420"></canvas>
+          <div class="signal-label">
+            <span>PROJECT MAP</span>
+            <strong>AI / Agents / Automation</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <p class="eyebrow">Collection</p>
+          <h2 id="projects-title">项目分类</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <span class="project-mark">AI</span>
+            <h3>智能体应用</h3>
+            <p>面向真实工作流的 AI Agent、任务助手、自动执行与协同工具。</p>
+          </article>
+
+          <article class="project-card">
+            <span class="project-mark">CV</span>
+            <h3>图像与视觉</h3>
+            <p>图像生成、识别、分割、空间理解与多模态视觉实验。</p>
+          </article>
+
+          <article class="project-card">
+            <span class="project-mark">NLP</span>
+            <h3>文本与知识</h3>
+            <p>内容生成、知识库问答、检索增强、文本分析与语言交互项目。</p>
+          </article>
+
+          <article class="project-card">
+            <span class="project-mark">OPS</span>
+            <h3>业务自动化</h3>
+            <p>面向销售、运营、客服、内容和管理场景的效率工具。</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a href="https://beian.miit.gov.cn" target="_blank" rel="noopener noreferrer">
+        粤ICP备2026025477号
+      </a>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
